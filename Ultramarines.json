@@ -3884,7 +3884,7 @@
               {"name": "SM", "$text": "+2", "typeId": "4505-de6f-d4ae-6280"},
               {"name": "AP", "$text": "2", "typeId": "a014-126b-3b7b-27e8"},
               {"name": "D", "$text": "2", "typeId": "6a9d-4feb-065a-33e7"},
-              {"name": "Special Rules", "$text": "-", "typeId": "ebe0-7b28-b40c-694e"},
+              {"name": "Special Rules", "$text": "Aflame (1)", "typeId": "ebe0-7b28-b40c-694e"},
               {"name": "Traits", "$text": "Power", "typeId": "76e3-c188-bc65-3467"}
             ]
           }
@@ -4327,11 +4327,15 @@
         "publicationId": "b905-0414-1057-bb34",
         "type": "unit",
         "costs": [
-          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 65},
-          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0},
+          {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 75},
           {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
           {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
-          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0}
+          {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+          {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+          {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+          {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+          {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0},
+          {"name": "Asset Point(s)", "typeId": "57e3-1031-7d4d-5ae3", "value": 0}
         ],
         "entryLinks": [
           {
@@ -4361,7 +4365,7 @@
         ],
         "selectionEntries": [
           {
-            "name": "Aegis Primus",
+            "name": "Aegis Champion",
             "id": "5d13-3466-56d5-1801",
             "hidden": false,
             "import": true,
@@ -4417,7 +4421,7 @@
             ],
             "profiles": [
               {
-                "name": "Aegis Primus",
+                "name": "Aegis Champion",
                 "id": "bee4-3968-4d4a-5572",
                 "hidden": false,
                 "typeId": "a76f-8e23-8c3e-166d",
@@ -4537,6 +4541,16 @@
                     "sortIndex": 3,
                     "type": "upgrade",
                     "constraints": [{"id": "d792-f258-4fb9-a083", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                    "costs": [
+                      {"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10},
+                      {"name": "Reaction Point(s)", "typeId": "c9ba-097e-c47f-ecc2", "value": 0},
+                      {"name": "Auxiliary Detachment(s)", "typeId": "3e8e-05ee-be52-12d6", "value": 0},
+                      {"name": "Apex Detachment(s)", "typeId": "159d-855c-533d-f592", "value": 0},
+                      {"name": "Combined Warlord and Lord of War Points", "typeId": "14bd-cad0-cd3d-8b23", "value": 0},
+                      {"name": "Mech LB", "typeId": "7275-cbe8-a563-7152", "value": 0},
+                      {"name": "Tank Detachments", "typeId": "2cdf-186c-a655-d907", "value": 0},
+                      {"name": "ZM Primary Detachment", "typeId": "37ff-b26e-18a9-7f57", "value": 0}
+                    ],
                     "entryLinks": [
                       {
                         "name": "Legatine Great Axe",
@@ -4691,36 +4705,35 @@
                   }
                 ]
               }
-            ]
-          }
-        ],
-        "selectionEntryGroups": [
-          {
-            "name": "Up to two Aegis Warriors in this Unit may have their power sword exchanged for one of the following:",
-            "id": "5541-eb5d-d996-e7ea",
-            "hidden": false,
-            "sortIndex": 3,
-            "constraints": [{"id": "2253-87bc-a863-3c48", "automatic": true, "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
-            "entryLinks": [
+            ],
+            "selectionEntryGroups": [
               {
-                "name": "Power fist",
-                "id": "8ad3-9380-b39f-5a14",
+                "name": "Up to two Aegis Warriors in this Unit may have their power sword exchanged for one of the following:",
+                "id": "49f4-3e88-4e57-b9ee",
                 "hidden": false,
-                "import": true,
-                "targetId": "2fcc-92a6-d03a-4b55",
-                "type": "selectionEntry",
-                "constraints": [{"id": "ac4d-214d-16bb-7c5e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
-                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}]
-              },
-              {
-                "name": "Chainfist",
-                "id": "1f1f-d41b-7dee-9421",
-                "hidden": false,
-                "import": true,
-                "targetId": "8322-1eca-e855-2683",
-                "type": "selectionEntry",
-                "constraints": [{"id": "f4b3-df93-b39a-dc77", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
-                "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 10}]
+                "entryLinks": [
+                  {
+                    "name": "Power fist",
+                    "id": "280c-bfe8-b874-2bae",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2fcc-92a6-d03a-4b55",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {"id": "b67d-5338-a5ea-96ac", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": false, "type": "max", "value": 0},
+                      {"id": "72e9-9878-3d40-e6ed", "field": "selections", "scope": "parent", "shared": false, "type": "max", "value": 1}
+                    ],
+                    "costs": [{"name": "Point(s)", "typeId": "9893-c379-920b-8982", "value": 5}],
+                    "modifiers": [
+                      {
+                        "field": "b67d-5338-a5ea-96ac",
+                        "type": "increment",
+                        "value": 2,
+                        "repeats": [{"childId": "model", "field": "selections", "includeChildSelections": true, "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
+                      }
+                    ]
+                  }
+                ]
               }
             ]
           }
