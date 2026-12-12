@@ -9,7 +9,7 @@
     "gameSystemId": "sys-9fe4-1dc3-b7c2-73cf",
     "gameSystemRevision": 1,
     "library": false,
-    "revision": 13,
+    "revision": 14,
     "type": "catalogue",
     "xmlns": "http://www.battlescribe.net/schema/catalogueSchema",
     "catalogueLinks": [
@@ -40,6 +40,23 @@
       {"name": "Questoris Mechanicum", "id": "14f8-2fe6-3bde-b735", "hidden": false}
     ],
     "entryLinks": [
+      {
+        "name": "Knight Dominus",
+        "id": "d0a1-2612-2026-0087",
+        "hidden": false,
+        "import": true,
+        "targetId": "d0a1-2612-2026-0001",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {
+            "name": "Lord of War",
+            "id": "d0a1-2612-2026-0088",
+            "hidden": false,
+            "primary": true,
+            "targetId": "a46f-a465-0ead-d6b8"
+          }
+        ]
+      },
       {
         "name": "Household Paradigms",
         "id": "c0cd-7f53-2f56-2015",
@@ -1852,6 +1869,1446 @@
       }
     ],
     "sharedSelectionEntries": [
+      {
+        "name": "Knight Dominus",
+        "id": "d0a1-2612-2026-0001",
+        "hidden": false,
+        "import": true,
+        "sortIndex": 4,
+        "type": "unit",
+        "categoryLinks": [
+          {
+            "name": "Warlord or Lord of War",
+            "id": "d0a1-2612-2026-0002",
+            "primary": false,
+            "targetId": "3420-1652-ccd9-aa8e"
+          }
+        ],
+        "costs": [
+          {
+            "name": "Point(s)",
+            "typeId": "9893-c379-920b-8982",
+            "value": 425
+          },
+          {
+            "name": "Asset Point(s)",
+            "typeId": "57e3-1031-7d4d-5ae3",
+            "value": 0
+          },
+          {
+            "name": "Reaction Point(s)",
+            "typeId": "c9ba-097e-c47f-ecc2",
+            "value": 0
+          },
+          {
+            "name": "Auxiliary Detachment(s)",
+            "typeId": "3e8e-05ee-be52-12d6",
+            "value": 0
+          },
+          {
+            "name": "Apex Detachment(s)",
+            "typeId": "159d-855c-533d-f592",
+            "value": 0
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Prime Unit",
+            "id": "d0a1-2612-2026-0003",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa2-78b1-637f-7fb2",
+            "type": "selectionEntry",
+            "entryLinks": [
+              {
+                "name": "Household Rank Prime Advantages",
+                "id": "d0a1-2612-2026-0004",
+                "hidden": false,
+                "import": true,
+                "targetId": "682c-89df-2b40-9302",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "category",
+                "type": "add",
+                "value": "ec63-43fc-c5f5-945d",
+                "conditions": [
+                  {
+                    "childId": "a46f-a465-0ead-d6b8",
+                    "field": "selections",
+                    "scope": "ancestor",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Ion Shield",
+            "id": "d0a1-2612-2026-0005",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 3,
+            "targetId": "b6e2-d84c-ca4a-c4db",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "d0a1-2612-2026-0006",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "d0a1-2612-2026-0007",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "name": "Questoris Vows",
+            "id": "d0a1-2612-2026-0008",
+            "hidden": false,
+            "import": true,
+            "targetId": "579c-d472-2e49-a276",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Twin meltagun",
+            "id": "d0a1-2612-2026-0068",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 2,
+            "targetId": "d0a1-2612-2026-0066",
+            "type": "selectionEntry",
+            "constraints": [
+              {
+                "id": "d0a1-2612-2026-0069",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 2
+              },
+              {
+                "id": "d0a1-2612-2026-006a",
+                "field": "selections",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 2
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Hull (Front) Mounted twin meltagun"
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {
+            "name": "[Allegiance]",
+            "id": "d0a1-2612-2026-0009",
+            "hidden": false,
+            "targetId": "bb66-f1f6-4d65-5a07",
+            "type": "profile"
+          },
+          {
+            "name": "[Questoris Familia]",
+            "id": "d0a1-2612-2026-000a",
+            "hidden": false,
+            "targetId": "32ec-1c1a-df63-3253",
+            "type": "profile"
+          },
+          {
+            "name": "Auto-Repair (X)",
+            "id": "d0a1-2612-2026-000b",
+            "hidden": false,
+            "targetId": "3973-ed50-1482-ff4a",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Auto-Repair (5+)"
+              }
+            ]
+          },
+          {
+            "name": "Explodes (X)",
+            "id": "d0a1-2612-2026-000c",
+            "hidden": false,
+            "targetId": "da5b-b871-20da-3e70",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Explodes (6+)"
+              }
+            ]
+          },
+          {
+            "name": "Vanguard (X)",
+            "id": "d0a1-2612-2026-000d",
+            "hidden": false,
+            "targetId": "530f-b733-993c-ec84",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Vanguard (2)"
+              }
+            ]
+          },
+          {
+            "name": "Independent Fire",
+            "id": "d0a1-2612-2026-0043",
+            "hidden": false,
+            "targetId": "5482-aadd-5fe0-a6ab",
+            "type": "rule"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "b7a1-629f-9d60-c2a9",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "remove",
+            "value": "3420-1652-ccd9-aa8e",
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "9c71-cdfc-f4ae-07cb",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4e1e-944f-a1c1-a9a8",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "8d49-126f-5500-aa28"
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Knight Dominus",
+            "id": "d0a1-2612-2026-000e",
+            "hidden": false,
+            "import": true,
+            "sortIndex": 1,
+            "type": "model",
+            "categoryLinks": [
+              {
+                "name": "Knight Model Sub-Type",
+                "id": "d0a1-2612-2026-000f",
+                "primary": false,
+                "targetId": "9a7d-3145-7edf-407a"
+              },
+              {
+                "name": "Vehicle Model Type",
+                "id": "d0a1-2612-2026-0010",
+                "primary": false,
+                "targetId": "aa5a-c9fd-1eb1-7a45"
+              },
+              {
+                "name": "Heavy Model Sub-Type",
+                "id": "d0a1-2612-2026-0042",
+                "primary": false,
+                "targetId": "1e7d-9066-28d2-97a0"
+              }
+            ],
+            "constraints": [
+              {
+                "id": "d0a1-2612-2026-0011",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "d0a1-2612-2026-0012",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Knight Dominus",
+                "id": "d0a1-2612-2026-0013",
+                "hidden": false,
+                "typeId": "f99e-9f4d-2075-5a0a",
+                "typeName": "Knight",
+                "characteristics": [
+                  {
+                    "name": "Type",
+                    "$text": "Vehicle (Knight, Heavy)",
+                    "typeId": "9aef-15c8-8a1e-e4eb"
+                  },
+                  {
+                    "name": "M",
+                    "$text": "10",
+                    "typeId": "5c03-7611-0933-bd64"
+                  },
+                  {
+                    "name": "WS",
+                    "$text": "4",
+                    "typeId": "dde5-e5bd-3253-000c"
+                  },
+                  {
+                    "name": "BS",
+                    "$text": "4",
+                    "typeId": "ba34-f6fb-6bdb-c847"
+                  },
+                  {
+                    "name": "S",
+                    "$text": "9",
+                    "typeId": "fec9-962a-96e4-62cf"
+                  },
+                  {
+                    "name": "Front",
+                    "$text": "13",
+                    "typeId": "49c5-6008-40ba-3781"
+                  },
+                  {
+                    "name": "Rear",
+                    "$text": "12",
+                    "typeId": "c974-3f7c-76d2-98a3"
+                  },
+                  {
+                    "name": "I",
+                    "$text": "3",
+                    "typeId": "f93c-1749-e2e9-3ab1"
+                  },
+                  {
+                    "name": "A",
+                    "$text": "3",
+                    "typeId": "2903-ca70-471c-2741"
+                  },
+                  {
+                    "name": "HP",
+                    "$text": "12",
+                    "typeId": "c427-cd22-b0d1-4db7"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Options",
+            "id": "d0a1-2612-2026-006b",
+            "hidden": false,
+            "sortIndex": 2,
+            "selectionEntryGroups": [
+              {
+                "name": "Must select two of the following:",
+                "id": "d0a1-2612-2026-0078",
+                "hidden": false,
+                "sortIndex": 1,
+                "constraints": [
+                  {
+                    "id": "d0a1-2612-2026-0079",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 2
+                  },
+                  {
+                    "id": "d0a1-2612-2026-007a",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 2
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Conflagration cannon",
+                    "id": "d0a1-2612-2026-006c",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "d0a1-2612-2026-0051",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "d0a1-2612-2026-006d",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "d0a1-2612-2026-006e",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 2
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Hull (Front) Mounted conflagration cannon"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Thundercoil harpoon",
+                    "id": "d0a1-2612-2026-006f",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "d0a1-2612-2026-0057",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "d0a1-2612-2026-0070",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "d0a1-2612-2026-0071",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 2
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 10
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Hull (Front) Mounted thundercoil harpoon"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Plasma decimator",
+                    "id": "d0a1-2612-2026-0072",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "d0a1-2612-2026-004b",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "d0a1-2612-2026-0073",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "d0a1-2612-2026-0074",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 2
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 15
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Dorsal (Front, Rear) Mounted plasma decimator"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Volcano lance",
+                    "id": "d0a1-2612-2026-0075",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 4,
+                    "targetId": "d0a1-2612-2026-0045",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "d0a1-2612-2026-0076",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "d0a1-2612-2026-0077",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 2
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 25
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Dorsal (Front, Rear) Mounted volcano lance"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Must select three of the following:",
+                "id": "d0a1-2612-2026-0084",
+                "hidden": false,
+                "sortIndex": 2,
+                "constraints": [
+                  {
+                    "id": "d0a1-2612-2026-0085",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 3
+                  },
+                  {
+                    "id": "d0a1-2612-2026-0086",
+                    "field": "selections",
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 3
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Shieldbreaker missile battery",
+                    "id": "d0a1-2612-2026-007b",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 1,
+                    "targetId": "d0a1-2612-2026-005d",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "d0a1-2612-2026-007c",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "d0a1-2612-2026-007d",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 3
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Dorsal (Front, Rear) Mounted shieldbreaker missile battery"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Twin siegebreaker cannon",
+                    "id": "d0a1-2612-2026-007e",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 2,
+                    "targetId": "d0a1-2612-2026-0062",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "d0a1-2612-2026-007f",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "d0a1-2612-2026-0080",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 3
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 5
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Dorsal (Front, Rear) Mounted twin siegebreaker cannon"
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Twin icarus autocannon",
+                    "id": "d0a1-2612-2026-0081",
+                    "hidden": false,
+                    "import": true,
+                    "sortIndex": 3,
+                    "targetId": "0530-1ab9-d2d2-db8a",
+                    "type": "selectionEntry",
+                    "constraints": [
+                      {
+                        "id": "d0a1-2612-2026-0082",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "min",
+                        "value": 0
+                      },
+                      {
+                        "id": "d0a1-2612-2026-0083",
+                        "field": "selections",
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "max",
+                        "value": 3
+                      }
+                    ],
+                    "costs": [
+                      {
+                        "name": "Point(s)",
+                        "typeId": "9893-c379-920b-8982",
+                        "value": 10
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "name",
+                        "type": "set",
+                        "value": "Dorsal (Front, Rear) Mounted twin icarus autocannon"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Volcano lance",
+        "id": "d0a1-2612-2026-0045",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armourbane",
+            "id": "d0a1-2612-2026-0046",
+            "hidden": false,
+            "targetId": "36ee-4c54-bced-a696",
+            "type": "rule"
+          },
+          {
+            "name": "Blast (X)",
+            "id": "d0a1-2612-2026-0047",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Blast (3\")"
+              }
+            ]
+          },
+          {
+            "name": "Ordnance (X)",
+            "id": "d0a1-2612-2026-0048",
+            "hidden": false,
+            "targetId": "b6b3-909a-b78a-3dbf",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ordnance (D)"
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Volcano lance",
+            "id": "d0a1-2612-2026-0044",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "80",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "1",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "12",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "2",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "3",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Armourbane, Blast (3\"), Ordnance (D)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "Las",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plasma decimator",
+        "id": "d0a1-2612-2026-004b",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Blast (X)",
+            "id": "d0a1-2612-2026-004c",
+            "hidden": false,
+            "targetId": "8687-05f8-7034-412c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Blast (5\")"
+              }
+            ]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "d0a1-2612-2026-004d",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Breaching (5+)"
+              }
+            ]
+          },
+          {
+            "name": "Breaching (X)",
+            "id": "d0a1-2612-2026-004e",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Breaching (4+)"
+              }
+            ]
+          },
+          {
+            "name": "Overload (X)",
+            "id": "d0a1-2612-2026-004f",
+            "hidden": false,
+            "targetId": "1d3a-d1e2-871a-63ae",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Overload (1)"
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Plasma decimator (Sustained fire)",
+            "id": "d0a1-2612-2026-0049",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "48",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "1",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "8",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast (5\"), Breaching (5+)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "Assault, Plasma",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          },
+          {
+            "name": "Plasma decimator (Maximal fire)",
+            "id": "d0a1-2612-2026-004a",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "48",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "1",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "9",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "3",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Blast (5\"), Breaching (4+), Overload (1)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "Assault, Plasma",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Conflagration cannon",
+        "id": "d0a1-2612-2026-0051",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Heavy (X)",
+            "id": "d0a1-2612-2026-0052",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Heavy (AP)"
+              }
+            ]
+          },
+          {
+            "name": "Panic (X)",
+            "id": "d0a1-2612-2026-0053",
+            "hidden": false,
+            "targetId": "82a7-f471-3fda-6ca1",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Panic (2)"
+              }
+            ]
+          },
+          {
+            "name": "Template",
+            "id": "d0a1-2612-2026-0054",
+            "hidden": false,
+            "targetId": "7df2-9e88-3285-cf6a",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Template (Hellstorm)"
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Conflagration cannon",
+            "id": "d0a1-2612-2026-0050",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "Template",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "1",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "6",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "1",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Heavy (AP), Panic (2), Template (Hellstorm)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "Flame",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thundercoil harpoon",
+        "id": "d0a1-2612-2026-0057",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armourbane",
+            "id": "d0a1-2612-2026-0058",
+            "hidden": false,
+            "targetId": "36ee-4c54-bced-a696",
+            "type": "rule"
+          },
+          {
+            "name": "Ordnance (X)",
+            "id": "d0a1-2612-2026-0059",
+            "hidden": false,
+            "targetId": "b6b3-909a-b78a-3dbf",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Ordnance (D)"
+              }
+            ]
+          },
+          {
+            "name": "Shock (X)",
+            "id": "d0a1-2612-2026-005a",
+            "hidden": false,
+            "targetId": "c6fd-28d0-3f80-672c",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Shock (Pinning, Stunned, Suppressed)"
+              }
+            ]
+          },
+          {
+            "name": "Detonation",
+            "id": "d0a1-2612-2026-005b",
+            "hidden": false,
+            "targetId": "7349-9e80-c051-c22f",
+            "type": "rule"
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Thundercoil harpoon",
+            "id": "d0a1-2612-2026-0055",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "12",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "1",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "12",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "2",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "4",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Armourbane, Ordnance (D), Shock (Pinning, Stunned, Suppressed)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "-",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          },
+          {
+            "name": "Thundercoil harpoon",
+            "id": "d0a1-2612-2026-0056",
+            "hidden": false,
+            "typeId": "3587-6dcd-005c-c263",
+            "typeName": "Melee Weapon",
+            "characteristics": [
+              {
+                "name": "IM",
+                "$text": "-3",
+                "typeId": "6eec-4093-f946-1014"
+              },
+              {
+                "name": "AM",
+                "$text": "1",
+                "typeId": "03d0-6094-84f0-e27e"
+              },
+              {
+                "name": "SM",
+                "$text": "12",
+                "typeId": "4505-de6f-d4ae-6280"
+              },
+              {
+                "name": "AP",
+                "$text": "2",
+                "typeId": "a014-126b-3b7b-27e8"
+              },
+              {
+                "name": "D",
+                "$text": "6",
+                "typeId": "6a9d-4feb-065a-33e7"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Armourbane, Detonation, Shock (Pinning, Stunned, Suppressed)",
+                "typeId": "ebe0-7b28-b40c-694e"
+              },
+              {
+                "name": "Traits",
+                "$text": "-",
+                "typeId": "76e3-c188-bc65-3467"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shieldbreaker missile battery",
+        "id": "d0a1-2612-2026-005d",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Armourbane",
+            "id": "d0a1-2612-2026-005e",
+            "hidden": false,
+            "targetId": "36ee-4c54-bced-a696",
+            "type": "rule"
+          },
+          {
+            "name": "Limited (X)",
+            "id": "d0a1-2612-2026-005f",
+            "hidden": false,
+            "targetId": "fe57-5bea-a3de-1e60",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Limited (2)"
+              }
+            ]
+          },
+          {
+            "name": "Shield-breaker (X)",
+            "id": "d0a1-2612-2026-0060",
+            "hidden": false,
+            "targetId": "28ce-8329-623c-e1a5",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Shield-breaker (2)"
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Shieldbreaker missile battery",
+            "id": "d0a1-2612-2026-005c",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "48",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "1",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "9",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "3",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "3",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Armourbane, Limited (2), Shield-breaker (2)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "Missile",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Twin siegebreaker cannon",
+        "id": "d0a1-2612-2026-0062",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Breaching (X)",
+            "id": "d0a1-2612-2026-0063",
+            "hidden": false,
+            "targetId": "b094-0b64-eb57-aed6",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Breaching (6+)"
+              }
+            ]
+          },
+          {
+            "name": "Heavy (X)",
+            "id": "d0a1-2612-2026-0064",
+            "hidden": false,
+            "targetId": "bc30-3b33-2683-01a2",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Heavy (FP)"
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Twin siegebreaker cannon",
+            "id": "d0a1-2612-2026-0061",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "48",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "3",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "7",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "4",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "2",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Breaching (6+), Heavy (FP)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "Auto",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Twin meltagun",
+        "id": "d0a1-2612-2026-0066",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [
+          {
+            "name": "Melta (X)",
+            "id": "d0a1-2612-2026-0067",
+            "hidden": false,
+            "targetId": "8ef6-917e-93da-43c3",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "name",
+                "type": "set",
+                "value": "Melta (6)"
+              }
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Twin meltagun",
+            "id": "d0a1-2612-2026-0065",
+            "hidden": false,
+            "typeId": "c591-09ed-3e6f-eb2b",
+            "typeName": "Ranged Weapon",
+            "characteristics": [
+              {
+                "name": "R",
+                "$text": "12",
+                "typeId": "cdb0-8654-6840-1037"
+              },
+              {
+                "name": "FP",
+                "$text": "1",
+                "typeId": "5037-1f27-1790-e355"
+              },
+              {
+                "name": "RS",
+                "$text": "9",
+                "typeId": "b9da-ee13-79f9-fa63"
+              },
+              {
+                "name": "AP",
+                "$text": "2",
+                "typeId": "7a23-0248-2b94-5951"
+              },
+              {
+                "name": "D",
+                "$text": "3",
+                "typeId": "88c3-1ca5-7dc1-f291"
+              },
+              {
+                "name": "Special Rules",
+                "$text": "Melta (6)",
+                "typeId": "5aad-137a-8ee2-63fd"
+              },
+              {
+                "name": "Traits",
+                "$text": "Melta",
+                "typeId": "1247-79d2-6cc1-8a03"
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Knight Questoris",
         "id": "6fbb-fa07-52b9-d350",
